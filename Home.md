@@ -1,1 +1,2 @@
-This is simple RFID system for behaviour experiments with caged animals. The equipment developed within this project is part of EcoHab cage. More information about this cage is published [here](https://elifesciences.org/articles/19532)
+This is simple RFID system for behaviour experiments with caged animals. The equipment developed within this project is part of EcoHab cage. More information about this cage is published [here](https://elifesciences.org/articles/19532).
+The role of the project is to recreate conditions that are close to natural from behaviour point of view. The controller consists of 8 RFID receivers that are synchronized to not interfere with each others. 
